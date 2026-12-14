@@ -1,0 +1,14 @@
+# secrets: never commit these
+.env
+config.json
+
+# saved bot data (contains customer links, tickets and invite counts)
+accounts.json
+tickets.json
+invites.json
+*.tmp
+
+# dependencies and logs
+node_modules/
+npm-debug.log*
+.DS_Store

@@ -1,0 +1,29 @@
+{
+  "name": "pterodactyl-hosting-bot",
+  "version": "5.2.0",
+  "description": "Discord bot for a Pterodactyl hosting business: self-service accounts, server manager, tickets, invites and admin tools.",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "check": "node --check bot.js && node --check tickets.js && node --check invites.js && node --check eggs.js && node --check slash.js && node --check serverTools.js && node --check extras.js && node --check catalog.js"
+  },
+  "engines": {
+    "node": ">=18.15"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.0",
+    "ws": "^8.18.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "pterodactyl",
+    "hosting",
+    "minecraft",
+    "tickets"
+  ],
+  "repository": "https://github.com/YOUR-USERNAME/pterodactyl-hosting-bot"
+}
